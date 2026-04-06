@@ -1,0 +1,39 @@
+# Ignore build output
+target/
+
+# Test output and reports
+test-output/
+ExtentReports/
+extentreport/
+reports/
+screenshots/
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Maven wrapper and local settings
+.mvn/
+.pom.xml.tag
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep any other user-specific files out
+local.properties
+
+# EOF

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UseCaseAutomationSuite" parallel="false">
+  <test name="DemoqaTests">
+    <classes>
+      <class name="tests.DemoqaInteractionsTest"/>
+      <class name="tests.PracticeFormTest"/>
+      <class name="tests.DatabaseStudentsTest"/>
+    </classes>
+  </test>
+</suite>
